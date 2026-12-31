@@ -1,0 +1,53 @@
+{
+  "batch_size": 64,
+  "warmup": 2,
+  "runs": 5,
+  "block_size": 64,
+  "backends": {
+    "naive": {
+      "median_ms": 100.25245299993912,
+      "min_ms": 97.59439999993447,
+      "throughput_sps": 638.3883694101615,
+      "stage_median_ms": {
+        "conv1_relu_pool": 22.49799199989866,
+        "conv2_relu_gap": 77.59820199999012,
+        "layernorm": 0.0372939998669608,
+        "mlp_head": 0.10513300003367476,
+        "softmax": 0.00794799984760175
+      },
+      "max_abs_diff_vs_numpy": 1.7881393432617188e-07,
+      "speedup_vs_naive": 1.0,
+      "top1_match_rate": 1.0
+    },
+    "optimized": {
+      "median_ms": 22.269521999987774,
+      "min_ms": 21.981423999932304,
+      "throughput_sps": 2873.8829688412325,
+      "stage_median_ms": {
+        "conv1_relu_pool": 13.965619000146035,
+        "conv2_relu_gap": 8.17343499988965,
+        "layernorm": 0.02892999987125222,
+        "mlp_head": 0.05602000010185293,
+        "softmax": 0.007414000037897495
+      },
+      "max_abs_diff_vs_numpy": 1.7881393432617188e-07,
+      "speedup_vs_naive": 4.5017783947043934,
+      "top1_match_rate": 1.0
+    },
+    "numpy": {
+      "median_ms": 16.395129000102315,
+      "min_ms": 16.200818000015715,
+      "throughput_sps": 3903.5984407076394,
+      "stage_median_ms": {
+        "conv1_relu_pool": 12.825495000015508,
+        "conv2_relu_gap": 3.319789999977729,
+        "layernorm": 0.07353099999818369,
+        "mlp_head": 0.03147000006720191,
+        "softmax": 0.02956899993478146
+      },
+      "max_abs_diff_vs_numpy": 0.0,
+      "speedup_vs_naive": 6.1147706126199735,
+      "top1_match_rate": 1.0
+    }
+  }
+}

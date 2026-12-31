@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "name": "Conv1 (16x1x28x28 -> 16)",
+      "direct_ms": 2.634771999964869,
+      "im2col_omp_ms": 0.41832099987004767,
+      "numpy_ms": 0.4320660000303178,
+      "speedup_im2col_vs_direct": 6.298445454049323
+    },
+    {
+      "name": "Conv2 (16x16x14x14 -> 32)",
+      "direct_ms": 19.50374600005489,
+      "im2col_omp_ms": 1.9121099999210855,
+      "numpy_ms": 0.8141680000335327,
+      "speedup_im2col_vs_direct": 10.200117148521699
+    },
+    {
+      "name": "Conv3 (8x32x28x28 -> 64)",
+      "direct_ms": 143.35898500007715,
+      "im2col_omp_ms": 10.275632000002588,
+      "numpy_ms": 2.596804999939195,
+      "speedup_im2col_vs_direct": 13.951354524961681
+    }
+  ]
+}

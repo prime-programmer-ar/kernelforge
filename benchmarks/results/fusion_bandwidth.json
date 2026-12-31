@@ -1,0 +1,179 @@
+{
+  "records": [
+    {
+      "shape": [
+        256,
+        1024
+      ],
+      "tensor_mb": 1.0,
+      "softmax": {
+        "unfused": {
+          "median_ms": 0.796537000042008,
+          "effective_gbps": 2.6328368925604204
+        },
+        "fused_omp": {
+          "median_ms": 0.2416509998965921,
+          "effective_gbps": 8.678432950401275
+        },
+        "numpy": {
+          "median_ms": 0.501360999805911,
+          "effective_gbps": 4.182918098559438
+        }
+      },
+      "layernorm": {
+        "unfused": {
+          "median_ms": 0.30691699998897093,
+          "effective_gbps": 6.832961354618223
+        },
+        "fused_omp": {
+          "median_ms": 0.08778699998401862,
+          "effective_gbps": 23.88909520067642
+        },
+        "numpy": {
+          "median_ms": 1.2367480001103104,
+          "effective_gbps": 1.6956987193938837
+        }
+      }
+    },
+    {
+      "shape": [
+        1024,
+        1024
+      ],
+      "tensor_mb": 4.0,
+      "softmax": {
+        "unfused": {
+          "median_ms": 3.277319000062562,
+          "effective_gbps": 2.5595945954116357
+        },
+        "fused_omp": {
+          "median_ms": 1.0338639999645238,
+          "effective_gbps": 8.113840892310641
+        },
+        "numpy": {
+          "median_ms": 1.9613699998899392,
+          "effective_gbps": 4.276912566456467
+        }
+      },
+      "layernorm": {
+        "unfused": {
+          "median_ms": 1.7062839999653079,
+          "effective_gbps": 4.916302327262377
+        },
+        "fused_omp": {
+          "median_ms": 0.4232419998970727,
+          "effective_gbps": 19.819885554930767
+        },
+        "numpy": {
+          "median_ms": 5.002062000130536,
+          "effective_gbps": 1.6770299927871921
+        }
+      }
+    },
+    {
+      "shape": [
+        2048,
+        2048
+      ],
+      "tensor_mb": 16.0,
+      "softmax": {
+        "unfused": {
+          "median_ms": 13.305045999914,
+          "effective_gbps": 2.521932806562028
+        },
+        "fused_omp": {
+          "median_ms": 4.222260000005917,
+          "effective_gbps": 7.94703121076224
+        },
+        "numpy": {
+          "median_ms": 12.281059000088135,
+          "effective_gbps": 2.7322099828491333
+        }
+      },
+      "layernorm": {
+        "unfused": {
+          "median_ms": 7.247078000091278,
+          "effective_gbps": 4.630063592468216
+        },
+        "fused_omp": {
+          "median_ms": 1.6981710000436578,
+          "effective_gbps": 19.759159707201075
+        },
+        "numpy": {
+          "median_ms": 28.053113000169105,
+          "effective_gbps": 1.196103690873727
+        }
+      }
+    },
+    {
+      "shape": [
+        4096,
+        2048
+      ],
+      "tensor_mb": 32.0,
+      "softmax": {
+        "unfused": {
+          "median_ms": 29.657685000074707,
+          "effective_gbps": 2.2627816028065224
+        },
+        "fused_omp": {
+          "median_ms": 20.369985999877827,
+          "effective_gbps": 3.294497306007108
+        },
+        "numpy": {
+          "median_ms": 39.89861699983521,
+          "effective_gbps": 1.6819847164195483
+        }
+      },
+      "layernorm": {
+        "unfused": {
+          "median_ms": 21.769321999954627,
+          "effective_gbps": 3.0827264165663895
+        },
+        "fused_omp": {
+          "median_ms": 5.558990000054109,
+          "effective_gbps": 12.072132527553888
+        },
+        "numpy": {
+          "median_ms": 97.80965100003414,
+          "effective_gbps": 0.686116996777512
+        }
+      }
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "tensor_mb": 64.0,
+      "softmax": {
+        "unfused": {
+          "median_ms": 92.93290999994497,
+          "effective_gbps": 1.444243250319822
+        },
+        "fused_omp": {
+          "median_ms": 22.428929999932734,
+          "effective_gbps": 5.9841342409291265
+        },
+        "numpy": {
+          "median_ms": 86.06080399999883,
+          "effective_gbps": 1.5595686045415265
+        }
+      },
+      "layernorm": {
+        "unfused": {
+          "median_ms": 76.5204189999622,
+          "effective_gbps": 1.7540119324237664
+        },
+        "fused_omp": {
+          "median_ms": 11.271211000121184,
+          "effective_gbps": 11.908013078502119
+        },
+        "numpy": {
+          "median_ms": 210.23781300004885,
+          "effective_gbps": 0.6384090762967023
+        }
+      }
+    }
+  ]
+}
