@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# C++ / CMake / Compiled Extensions
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.so
+*.pyd
+*.dll
+*.dylib
+*.o
+*.a
+_skbuild/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "pybind11>=3.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "kernelforge"
+version = "0.1.0"
+description = "CPU-level ML operator optimization in C++20 + OpenMP with zero-copy pybind11 bindings, reproducible benchmarks, and a zero-PyTorch inference engine."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "kernelforge contributors" }]
+dependencies = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "psutil>=5.9",
+    "typer>=0.12",
+    "rich>=13.7",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+kernelforge = "kernelforge.cli:app"
+
+[tool.scikit-build]
+wheel.packages = ["src/kernelforge"]
+cmake.build-type = "Release"
+minimum-version = "build-system.requires"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["B008"]
