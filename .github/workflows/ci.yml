@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  build-test-lint:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Build C++20 extension and install dependencies
+        run: uv sync --locked
+
+      - name: Print runtime and build info
+        run: uv run kernelforge info
+
+      - name: Run pytest suite
+        run: uv run pytest -v
+
+      - name: Run ruff linter
+        run: uv run ruff check .
+
+      - name: Verify offline plot regeneration from committed JSON
+        run: |
+          uv run kernelforge plot --results-dir benchmarks/results --output-dir /tmp/ci_figures
+          ls -lh /tmp/ci_figures/0*.png
