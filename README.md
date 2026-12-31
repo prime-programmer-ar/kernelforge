@@ -1,5 +1,8 @@
 # kernelforge
 
+[![CI](https://github.com/prime-programmer-ar/kernelforge/actions/workflows/ci.yml/badge.svg)](https://github.com/prime-programmer-ar/kernelforge/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **kernelforge** is a CPU performance-engineering library of hand-written C++20 + OpenMP machine learning kernels (`matmul`, fused `softmax`/`layernorm`, and `im2col` `conv2d`) exposed to Python via zero-copy `pybind11` bindings. Every intermediate optimization stage is preserved as a callable Python operator, benchmarked against Pure Python and NumPy/OpenBLAS, and wired into a self-contained zero-PyTorch CNN+MLP CPU inference engine.
 
 ![Matrix Multiplication Optimization Ladder](benchmarks/figures/01_speed_ladder_gflops.png)

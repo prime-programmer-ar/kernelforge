@@ -5,11 +5,11 @@ build-backend = "scikit_build_core.build"
 [project]
 name = "kernelforge"
 version = "0.1.0"
-description = "CPU-level ML operator optimization in C++20 + OpenMP with zero-copy pybind11 bindings, reproducible benchmarks, and a zero-PyTorch inference engine."
+description = "C++20/OpenMP CPU ML operator library with zero-copy pybind11 bindings, empirical benchmarks, and a zero-PyTorch inference engine."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
-authors = [{ name = "kernelforge contributors" }]
+license = { file = "LICENSE" }
+authors = [{ name = "Zain Qamar" }]
 dependencies = [
     "numpy>=1.26",
     "matplotlib>=3.8",
@@ -17,6 +17,11 @@ dependencies = [
     "typer>=0.12",
     "rich>=13.7",
 ]
+
+[project.urls]
+Homepage = "https://github.com/prime-programmer-ar/kernelforge"
+Repository = "https://github.com/prime-programmer-ar/kernelforge"
+Issues = "https://github.com/prime-programmer-ar/kernelforge/issues"
 
 [dependency-groups]
 dev = [
